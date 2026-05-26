@@ -55,11 +55,13 @@ export default function AppLayout({ children, unreadCount = 0 }) {
   const sidebar = (
     <aside className="w-64 shrink-0 flex flex-col bg-dark2 border-r border-white/5 min-h-screen">
       <div className="p-6 border-b border-white/5">
-        <img
-          src="/assets/fidelapp-logo-completo.png"
-          alt="FidelApp"
-          className="h-8 w-auto object-contain"
-        />
+        <div className="bg-brand-gray rounded-lg px-3 py-2 inline-block">
+          <img
+            src="/assets/fidelapp-logo-completo.png"
+            alt="FidelApp"
+            className="h-6 w-auto object-contain"
+          />
+        </div>
       </div>
 
       <nav className="flex-1 p-4 flex flex-col gap-1">
@@ -103,7 +105,9 @@ export default function AppLayout({ children, unreadCount = 0 }) {
           >
             ☰
           </button>
-          <img src="/assets/fidelapp-logo-completo.png" alt="FidelApp" className="h-7 w-auto object-contain" />
+          <div className="bg-brand-gray rounded-lg px-2.5 py-1.5 inline-block">
+            <img src="/assets/fidelapp-logo-completo.png" alt="FidelApp" className="h-5 w-auto object-contain" />
+          </div>
         </div>
 
         <main className="flex-1 p-6 lg:p-8">{children}</main>

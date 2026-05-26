@@ -6,7 +6,7 @@
   --color-dark2: #111113;
   --color-dark3: #1A1A1D;
   --color-brand-gray: #D6D7D7;
-  --font-display: 'Syne', sans-serif;
+  --font-display: 'Bricolage Grotesque', sans-serif;
   --font-body: 'DM Sans', sans-serif;
 }
 
@@ -24,7 +24,7 @@ body {
 }
 
 h1, h2, h3, h4, h5, h6 {
-  font-family: 'Syne', sans-serif;
+  font-family: 'Bricolage Grotesque', sans-serif;
 }
 
 /* Noise texture overlay for atmospheric backgrounds */
